@@ -1,0 +1,52 @@
+
+
+```html
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>10वीं बोर्ड रिज़ल्ट - Jayashva Kumar</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f3f3f3;
+      color: #222;
+      padding: 20px;
+    }
+    .container {
+      max-width: 700px;
+      margin: auto;
+      background: #fff;
+      padding: 20px;
+      border: 2px solid #c00;
+    }
+    h1, h2 {
+      text-align: center;
+      color: maroon;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 15px;
+    }
+    th, td {
+      padding: 8px 12px;
+      border: 1px solid #999;
+      text-align: left;
+    }
+    .passed {
+      margin-top: 20px;
+      font-weight: bold;
+      color: green;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>माध्यमिक शिक्षा परिषद, उत्तर प्रदेश, इलाहाबाद</h1>
+    <h2>High School (10th) Examination Result - 2019</h2>
+
+    <h3>Candidate Details</h3>
+    <table>
